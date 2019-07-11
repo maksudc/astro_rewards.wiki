@@ -44,7 +44,7 @@
     "partner":{
       "id": 3,
       "name": "ZALORA",
-      "logo": "/static/images/partners/zalora.png"
+      "logo": "http://localhost:3000/static/images/partners/zalora.png"
     },
     "title": "Get 20% Off Storewide",
     "flash": false,
